@@ -1,0 +1,56 @@
+body{
+  font-family:'Poppins', roboto, Arial;
+}
+p1{
+  color:white;
+  font-size:36px;
+  font-weight:700;
+}
+.sign{
+  background:#452d2d;
+  top:100px;
+  margin-top:10%;
+  border-radius:15px;
+  text-align:center;
+  padding:4% 3%;
+}
+input{
+  width:300px;
+  height:40px;
+  padding-left:15px;
+  background:transparent;
+  color:white;
+  font-size:18px;
+  border-radius:8px;
+  border:1px solid white;
+}
+input:focus{
+  outline:none;
+  border:2px solid white;
+}
+.sign-up{
+  background:linear-gradient(to right, #0101f3, #0e3c8b, #047ba7);
+  color:white;
+  font-weight:600;
+  font-size:22px;
+  border:none;
+  padding:10px 15px;
+  border-radius:25px;
+  width:200px;
+}
+h2{
+  bottom:23%;
+  text-align:center;
+  color:red;
+  font-size:15px;
+  display:flex;
+  justify-content: center;
+}
+@media(max-width: 768px) {
+  h2{
+  text-align:center;
+  color:red;
+  font-size:15px;
+  justify-content: center;
+  }
+}
